@@ -1,6 +1,8 @@
-print(range(5))
-for i in range(5):  
-    print(i)
-TEMPERATURE_SCALES = ("Fahrenheit", "Kelvin", "Celsius")
-non_celsius_scales = TEMPERATURE_SCALES[1::-1] 
-print(non_celsius_scales)
+import pandas as pd
+import os
+from pathlib import Path                    
+print('os.getcwd:', os.getcwd())
+path = path = Path(__file__).parent / "CompanionRepository" / "xl" / "course_participants.xlsx"
+print("Path", path) 
+df = pd.read_excel(path)   
+print(df) 
